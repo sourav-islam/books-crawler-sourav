@@ -26,6 +26,36 @@ ROBOTSTXT_OBEY = True
 CONCURRENT_REQUESTS_PER_DOMAIN = 1
 DOWNLOAD_DELAY = 1
 
+SQLITE_DB_NAME = "books_storage.db"
+ITEM_PIPELINES = {
+    "books_crawler.pipelines.BookCleaningPipeline": 300,
+    "books_crawler.pipelines.SQLitePipeline": 800,
+}
+
+
+# 1. List the structural target serialization extensions to allocate
+FEED_FORMATS = ["json", "csv", "xml"]
+
+# 2. Configure separate storage files and tracking options
+FEEDS = {
+    "books.json": {
+        "format": "json",
+        "encoding": "utf8",
+        "indent": 4,
+        "overwrite": True
+    },
+    "books.csv": {
+        "format": "csv",
+        "encoding": "utf8",
+        "overwrite": True
+    },
+    "books.xml": {
+        "format": "xml",
+        "encoding": "utf8",
+        "indent": 4,
+        "overwrite": True
+    }
+}
 # Disable cookies (enabled by default)
 #COOKIES_ENABLED = False
 

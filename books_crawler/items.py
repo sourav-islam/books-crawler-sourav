@@ -5,8 +5,13 @@
 
 import scrapy
 
-
-class BooksCrawlerItem(scrapy.Item):
-    # define the fields for your item here like:
-    # name = scrapy.Field()
-    pass
+class BookItem(scrapy.Item):
+    """
+    Data container schema defining the exact fields to extract for each book.
+    """
+    title = scrapy.Field()
+    price = scrapy.Field()
+    availability = scrapy.Field()
+    product_url = scrapy.Field()
+    image_url = scrapy.Field()
+    category = scrapy.Field()
