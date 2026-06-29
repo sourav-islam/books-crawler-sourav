@@ -8,6 +8,7 @@ __pycache__/
 *.pyc
 *.pyo
 *.pyd
+setup.py
 
 # Scrapy local data outputs (keep your repo clean)
 *.db
@@ -21,3 +22,7 @@ __pycache__/
 .vscode/
 .idea/
 .DS_Store
+
+# build /productions
+build
+project.egg-info
