@@ -1,5 +1,5 @@
 
-```markdown
+
 # Books Crawler System
 
 A robust, production-grade Scrapy data pipeline designed to extract, clean, and persist product details dynamically from [Books to Scrape](https://books.toscrape.com/). This system implements stratified random sampling across discovery channels, normalizes unstructured data via custom pipelines, and packages the runtime into a containerized, API-driven Scrapyd deployment environment.
